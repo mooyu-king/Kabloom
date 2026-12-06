@@ -1,2 +1,5 @@
 /sitemap.rss
   Content-Type: application/rss+xml; charset=utf-8
+
+/sitemap.atom
+  Content-Type: application/atom+xml; charset=utf-8

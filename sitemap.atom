@@ -1,0 +1,79 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<feed xmlns="http://www.w3.org/2005/Atom" xml:lang="en">
+  <id>https://kabloom.cc/sitemap.atom</id>
+  <title>Kabloom</title>
+  <link rel="self" type="application/atom+xml" href="https://kabloom.cc/sitemap.atom" />
+  <link rel="alternate" href="https://kabloom.cc/" />
+  <updated>2026-12-05T00:00:00Z</updated>
+  <author><name>Kabloom</name></author>
+  <entry>
+    <id>https://kabloom.cc/fortillion/</id>
+    <title>Fortillion — Play Free Online | Kabloom</title>
+    <link rel="alternate" href="https://kabloom.cc/fortillion/" />
+    <updated>2026-12-05T00:00:00Z</updated>
+    <summary>Play Fortillion free online. Practice sorting clues before the timer starts, then try ten questions in Rare or Crowd mode.</summary>
+  </entry>
+  <entry>
+    <id>https://kabloom.cc/</id>
+    <title>Kabloom Sky Climb – Play Trivia Free Online</title>
+    <link rel="alternate" href="https://kabloom.cc/" />
+    <updated>2026-11-19T00:00:00Z</updated>
+    <summary>Play a Kabloom-style trivia climb free online. Try Crowdict Draft, learn the one-use answer rule, and compare scores with the multiplier calculator.</summary>
+  </entry>
+  <entry>
+    <id>https://kabloom.cc/medical-krillion/</id>
+    <title>Medical Krillion — Play Medical Trivia Online</title>
+    <link rel="alternate" href="https://kabloom.cc/medical-krillion/" />
+    <updated>2026-11-21T00:00:00Z</updated>
+    <summary>Play Medical Krillion in Rare or Crowd. Try ten timed medical trivia prompts, prepare with a pocket checklist and explore an illustrated guide.</summary>
+  </entry>
+  <entry>
+    <id>https://kabloom.cc/gd-krillion/</id>
+    <title>GD Krillion: A Short Geometry Dash Quiz</title>
+    <link rel="alternate" href="https://kabloom.cc/gd-krillion/" />
+    <updated>2026-11-24T00:00:00Z</updated>
+    <summary>Play GD Krillion online. Prepare for a ten-question Geometry Dash round, avoid typing time-outs and choose Rare or Crowd before you start.</summary>
+  </entry>
+  <entry>
+    <id>https://kabloom.cc/football-krillion/</id>
+    <title>Football Krillion: A Quick Soccer Quiz</title>
+    <link rel="alternate" href="https://kabloom.cc/football-krillion/" />
+    <updated>2026-11-25T00:00:00Z</updated>
+    <summary>Play Football Krillion in your browser. Learn the short Daily flow, get the mobile keyboard ready and decide when to answer or pass.</summary>
+  </entry>
+  <entry>
+    <id>https://kabloom.cc/xmasillion/</id>
+    <title>Xmasillion — Play Free Online Christmas Trivia</title>
+    <link rel="alternate" href="https://kabloom.cc/xmasillion/" />
+    <updated>2026-12-05T00:00:00Z</updated>
+    <summary>Play Xmasillion free online. Ride through ten Christmas clues, try illustrated holiday warm-ups and find fitting Crowd or Rare answers.</summary>
+  </entry>
+  <entry>
+    <id>https://kabloom.cc/about/</id>
+    <title>About Us | Kabloom.cc</title>
+    <link rel="alternate" href="https://kabloom.cc/about/" />
+    <updated>2026-11-19T00:00:00Z</updated>
+    <summary>Learn why Kabloom.cc pairs a one-use trivia strategy guide with the independent Sky Climb challenge.</summary>
+  </entry>
+  <entry>
+    <id>https://kabloom.cc/privacy/</id>
+    <title>Privacy Policy | Kabloom.cc</title>
+    <link rel="alternate" href="https://kabloom.cc/privacy/" />
+    <updated>2026-11-19T00:00:00Z</updated>
+    <summary>See how Kabloom.cc handles Plausible analytics, browser storage, installation and the embedded game.</summary>
+  </entry>
+  <entry>
+    <id>https://kabloom.cc/contact/</id>
+    <title>Contact | Kabloom.cc</title>
+    <link rel="alternate" href="https://kabloom.cc/contact/" />
+    <updated>2026-11-19T00:00:00Z</updated>
+    <summary>Contact the Kabloom.cc team about the guide, accessibility, artwork, or an issue with the embedded player.</summary>
+  </entry>
+  <entry>
+    <id>https://kabloom.cc/terms/</id>
+    <title>Terms of Service | Kabloom.cc</title>
+    <link rel="alternate" href="https://kabloom.cc/terms/" />
+    <updated>2026-11-19T00:00:00Z</updated>
+    <summary>Read the use terms for Kabloom.cc, its scoring examples and the third-party trivia player.</summary>
+  </entry>
+</feed>
