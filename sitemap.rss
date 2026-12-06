@@ -1,0 +1,70 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom">
+  <channel>
+    <title>Kabloom</title>
+    <link>https://kabloom.cc/</link>
+    <description>Playable games and guides on Kabloom.</description>
+    <language>en</language>
+    <atom:link href="https://kabloom.cc/sitemap.rss" rel="self" type="application/rss+xml" />
+    <item>
+      <title>Fortillion — Play Free Online | Kabloom</title>
+      <link>https://kabloom.cc/fortillion/</link>
+      <guid isPermaLink="true">https://kabloom.cc/fortillion/</guid>
+      <description>Play Fortillion free online. Practice sorting clues before the timer starts, then try ten questions in Rare or Crowd mode.</description>
+    </item>
+    <item>
+      <title>Kabloom Sky Climb – Play Trivia Free Online</title>
+      <link>https://kabloom.cc/</link>
+      <guid isPermaLink="true">https://kabloom.cc/</guid>
+      <description>Play a Kabloom-style trivia climb free online. Try Crowdict Draft, learn the one-use answer rule, and compare scores with the multiplier calculator.</description>
+    </item>
+    <item>
+      <title>Medical Krillion — Play Medical Trivia Online</title>
+      <link>https://kabloom.cc/medical-krillion/</link>
+      <guid isPermaLink="true">https://kabloom.cc/medical-krillion/</guid>
+      <description>Play Medical Krillion in Rare or Crowd. Try ten timed medical trivia prompts, prepare with a pocket checklist and explore an illustrated guide.</description>
+    </item>
+    <item>
+      <title>GD Krillion: A Short Geometry Dash Quiz</title>
+      <link>https://kabloom.cc/gd-krillion/</link>
+      <guid isPermaLink="true">https://kabloom.cc/gd-krillion/</guid>
+      <description>Play GD Krillion online. Prepare for a ten-question Geometry Dash round, avoid typing time-outs and choose Rare or Crowd before you start.</description>
+    </item>
+    <item>
+      <title>Football Krillion: A Quick Soccer Quiz</title>
+      <link>https://kabloom.cc/football-krillion/</link>
+      <guid isPermaLink="true">https://kabloom.cc/football-krillion/</guid>
+      <description>Play Football Krillion in your browser. Learn the short Daily flow, get the mobile keyboard ready and decide when to answer or pass.</description>
+    </item>
+    <item>
+      <title>Xmasillion — Play Free Online Christmas Trivia</title>
+      <link>https://kabloom.cc/xmasillion/</link>
+      <guid isPermaLink="true">https://kabloom.cc/xmasillion/</guid>
+      <description>Play Xmasillion free online. Ride through ten Christmas clues, try illustrated holiday warm-ups and find fitting Crowd or Rare answers.</description>
+    </item>
+    <item>
+      <title>About Us | Kabloom.cc</title>
+      <link>https://kabloom.cc/about/</link>
+      <guid isPermaLink="true">https://kabloom.cc/about/</guid>
+      <description>Learn why Kabloom.cc pairs a one-use trivia strategy guide with the independent Sky Climb challenge.</description>
+    </item>
+    <item>
+      <title>Privacy Policy | Kabloom.cc</title>
+      <link>https://kabloom.cc/privacy/</link>
+      <guid isPermaLink="true">https://kabloom.cc/privacy/</guid>
+      <description>See how Kabloom.cc handles Plausible analytics, browser storage, installation and the embedded game.</description>
+    </item>
+    <item>
+      <title>Contact | Kabloom.cc</title>
+      <link>https://kabloom.cc/contact/</link>
+      <guid isPermaLink="true">https://kabloom.cc/contact/</guid>
+      <description>Contact the Kabloom.cc team about the guide, accessibility, artwork, or an issue with the embedded player.</description>
+    </item>
+    <item>
+      <title>Terms of Service | Kabloom.cc</title>
+      <link>https://kabloom.cc/terms/</link>
+      <guid isPermaLink="true">https://kabloom.cc/terms/</guid>
+      <description>Read the use terms for Kabloom.cc, its scoring examples and the third-party trivia player.</description>
+    </item>
+  </channel>
+</rss>
