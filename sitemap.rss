@@ -66,5 +66,11 @@
       <guid isPermaLink="true">https://kabloom.cc/terms/</guid>
       <description>Read the use terms for Kabloom.cc, its scoring examples and the third-party trivia player.</description>
     </item>
-  </channel>
+    <item>
+      <title>Marvel Krillion Warm-Up Quiz | Kabloom</title>
+      <link>https://kabloom.cc/marvel-krillion/</link>
+      <guid isPermaLink="true">https://kabloom.cc/marvel-krillion/</guid>
+      <description>Play Marvel Krillion free and try illustrated warm-ups that help you choose a valid answer and understand the Marvelillion score.</description>
+    </item>
+</channel>
 </rss>
