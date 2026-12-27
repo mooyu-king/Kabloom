@@ -153,9 +153,108 @@ export const points=(q,id)=>q.good.includes(id)?60+20*Math.floor(q.good.indexOf(
 export const utc=()=>new Date().toISOString().slice(0,10)
 export const detect=tags=>tags.map(t=>languages.indexOf(String(t).toLowerCase().split(/[-_]/)[0])).find(i=>i>=0)??0
 // One prompt per topic. Each four-day block visits every card once.
-export function deck(day,mode){
+const editions=[
+ {
+  "lane": 2,
+  "pic": "boot",
+  "good": [
+   87,
+   88,
+   91
+  ],
+  "title": [
+   "Pick the signature finisher associated with Randy Orton, John Cena or Triple H on this card.",
+   "Elige el remate de Randy Orton, John Cena o Triple H en esta tarjeta.",
+   "Escolha o golpe final de Randy Orton, John Cena ou Triple H nesta carta.",
+   "从这张卡中选出兰迪·奥顿、约翰·塞纳或 Triple H 的招牌终结技。",
+   "Choisis dans cette carte la prise de finition de Randy Orton, John Cena ou Triple H.",
+   "Pilih jurus penutup Randy Orton, John Cena atau Triple H di kartu ini."
+  ],
+  "id": 28,
+  "choices": [
+   99,
+   87,
+   97,
+   91,
+   101,
+   103,
+   88,
+   100
+  ],
+  "date": "2026-12-28"
+ },
+ {
+  "lane": 6,
+  "pic": "flash",
+  "good": [
+   19,
+   20,
+   21
+  ],
+  "title": [
+   "Who uses the nickname The Man, The Queen or The EST of WWE?",
+   "¿Quién usa el apodo The Man, The Queen o The EST of WWE?",
+   "Quem usa o apelido The Man, The Queen ou The EST of WWE?",
+   "谁的绰号是 The Man、The Queen 或 The EST of WWE？",
+   "Qui est surnommée The Man, The Queen ou The EST of WWE ?",
+   "Siapa yang dijuluki The Man, The Queen atau The EST of WWE?"
+  ],
+  "id": 29,
+  "choices": [
+   25,
+   20,
+   23,
+   28,
+   24,
+   21,
+   27,
+   19
+  ],
+  "date": "2026-12-28"
+ },
+ {
+  "lane": 1,
+  "pic": "chain",
+  "good": [
+   7,
+   43,
+   46
+  ],
+  "title": [
+   "At WrestleMania X-Seven, who partnered Christian, Jeff Hardy or D-Von Dudley in TLC II?",
+   "En TLC II de WrestleMania X-Seven, ¿quién hizo pareja con Christian, Jeff Hardy o D-Von Dudley?",
+   "No TLC II da WrestleMania X-Seven, quem fez dupla com Christian, Jeff Hardy ou D-Von Dudley?",
+   "在摔角狂热 17 的 TLC II 中，谁是克里斯蒂安、杰夫·哈迪或 D-Von 的搭档？",
+   "À WrestleMania X-Seven, qui faisait équipe avec Christian, Jeff Hardy ou D-Von Dudley en TLC II ?",
+   "Di TLC II WrestleMania X-Seven, siapa rekan Christian, Jeff Hardy atau D-Von Dudley?"
+  ],
+  "id": 30,
+  "choices": [
+   1,
+   13,
+   9,
+   2,
+   50,
+   43,
+   46,
+   7
+  ],
+  "date": "2026-12-28"
+ }
+]
+bank.push(...editions)
+const replacements={'2026-12-28':{}}
+export function deck(day,mode,now=Date.now()){
+ const cutoff=new Date(now).toISOString().slice(0,10)
  const n=Math.floor(Date.parse(day)/86400000)
  const queue=Array.from({length:7},(_,k)=>4*k+(mode==='daily'?(n*(k%2?3:1)+k+Math.floor(n/4)*(k+1))%4:Math.floor(Math.random()*4)))
  const cut=mode==='daily'?n%7:Math.floor(Math.random()*7)
- return queue.slice(cut).concat(queue.slice(0,cut))
+ return queue.slice(cut).concat(queue.slice(0,cut)).map((id,i)=>{
+  const lane=Math.floor(id/4)
+  if(mode==='daily')return editions.find(q=>q.date===day&&q.lane===lane)?.id??replacements[day]?.[i]??id
+  const extra=editions.filter(q=>q.lane===lane&&q.date<cutoff)
+  if(!extra.length)return id
+  const index=Math.floor(Math.random()*(4+extra.length))
+  return index<4?4*lane+index:extra[index-4].id
+ })
 }
