@@ -1,5 +1,5 @@
-import {bank,words,points,match,deck,utc,languages,detect} from './bank.mjs?v=2e9a44782dcd'
-import {icon,ui} from './ui.mjs?v=2e9a44782dcd'
+import {bank,words,points,match,deck,utc,languages,detect} from './bank.mjs?v=ad96a2e14121'
+import {icon,ui} from './ui.mjs?v=ad96a2e14121'
 
 const $=id=>document.getElementById(id)
 const game=$('game'),panel=$('panel'),bar=$('bar'),modal=$('modal')
